@@ -1,0 +1,10 @@
+node_modules/
+.env
+dist/
+
+# editor
+.vscode/
+
+# personal study notes (project ka hissa nahi)
+NOTES.pdf
+notes/
